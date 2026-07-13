@@ -1,0 +1,60 @@
+﻿,,"Non-Leveraged, Non-Inverse ETFs = 58 ETFs",,,,,,,,
+Ticker,IS Last 20D Avg Volume,OOS Last 20D Avg Volume,Category,Start Date in Market,Leverage,ETF Name,IS Last 20D Avg Volume Raw,OOS Last 20D Avg Volume Raw,Qualifying Branches (>=40 IS Trades),Max IS Trades Any Branch
+BKLN,6.0M,10.0M,Bank Loan,3-3-11,1x,Invesco Senior Loan ETF,6036035,9981720,1227,671
+GLD,5.7M,8.7M,Commodities Focused,11-18-04,1x,SPDR Gold Shares,5653525,8749460,1288,1223
+IAU,6.9M,7.5M,Commodities Focused,1-28-05,1x,iShares Gold Trust,6874390,7512480,1276,1192
+SLV,11.2M,23.9M,Commodities Focused,4-28-06,1x,iShares Silver Trust,11206320,23885605,1294,1022
+XLY,5.8M,8.0M,Consumer Cyclical,12-22-98,1x,State Street Consumer Discretionary Select Sector SPDR ETF,5805400,7956010,1273,1701
+XLP,9.5M,12.7M,Consumer Defensive,12-22-98,1x,State Street Consumer Staples Select Sector SPDR ETF,9491755,12664465,1270,1511
+LQD,7.6M,28.7M,Corporate Bond,7-30-02,1x,iShares iBoxx $ Investment Grade Corporate Bond ETF,7601550,28683940,1257,1380
+EEM,59.7M,31.6M,Diversified Emerging Mkts,4-14-03,1x,iShares MSCI Emerging Markets ETF,59651630,31557345,1259,1511
+IEMG,12.6M,13.7M,Diversified Emerging Mkts,10-24-12,1x,iShares Core MSCI Emerging Markets ETF,12568600,13712485,1210,666
+VWO,9.8M,9.3M,Diversified Emerging Mkts,3-10-05,1x,Vanguard Emerging Markets Stock Index Fund,9767995,9283810,1264,1323
+AMLP,7.2M,1.6M,Energy Limited Partnership,8-25-10,1x,Alerian MLP ETF,7220604,1578840,1254,632
+XLE,26.8M,33.7M,Equity Energy,12-22-98,1x,State Street Energy Select Sector SPDR ETF,26762990,33654760,1269,1596
+XOP,7.3M,3.5M,Equity Energy,6-22-06,1x,State Street SPDR S&P Oil & Gas Exploration & Production ETF,7296339,3512728,1254,1021
+GDX,50.2M,27.4M,Equity Precious Metals,5-22-06,1x,VanEck Gold Miners ETF,50179925,27358545,1271,954
+GDXJ,15.6M,6.2M,Equity Precious Metals,11-11-09,1x,VanEck Junior Gold Miners ETF,15640470,6163486,1250,711
+EZU,3.4M,1.1M,Europe Stock,7-31-00,1x,iShares MSCI Eurozone ETF,3425790,1100815,1294,1747
+KRE,4.8M,16.1M,Financial,6-22-06,1x,State Street SPDR S&P Regional Banking ETF,4799895,16069960,1245,984
+EWA,3.0M,3.0M,Focused Region,3-18-96,1x,iShares MSCI Australia ETF,3017935,3035130,1280,1722
+EWG,3.2M,1.1M,Focused Region,3-18-96,1x,iShares MSCI Germany ETF,3165665,1127475,1305,1998
+EWY,3.2M,23.7M,Focused Region,5-12-00,1x,iShares MSCI South Korea ETF,3226700,23719860,1290,1738
+EWZ,21.4M,21.2M,Focused Region,7-14-00,1x,iShares MSCI Brazil ETF,21397395,21186245,1302,1470
+EFA,23.8M,15.5M,Foreign Large Blend,8-27-01,1x,iShares MSCI EAFE ETF,23754670,15498495,1286,1693
+IEFA,7.6M,11.1M,Foreign Large Blend,10-24-12,1x,iShares Core MSCI EAFE ETF,7634555,11078960,1191,693
+SCHF,5.4M,7.9M,Foreign Large Blend,11-3-09,1x,Schwab International Equity ETF,5374960,7863680,1227,960
+VEA,7.6M,12.8M,Foreign Large Blend,7-26-07,1x,Vanguard FTSE Developed Markets Index Fund ETF Shares,7560155,12804430,1268,1157
+ASHR,3.4M,4.5M,Greater China Region,11-6-13,1x,Xtrackers Harvest CSI 300 China A-Shares ETF,3362625,4464327,1165,607
+EWH,4.9M,3.3M,Greater China Region,3-18-96,1x,iShares MSCI Hong Kong ETF,4879845,3280795,1299,1878
+EWT,3.4M,7.0M,Greater China Region,6-23-00,1x,iShares MSCI Taiwan ETF,3385485,6954235,1276,1620
+FXI,21.7M,28.8M,Greater China Region,10-8-04,1x,iShares China Large-Cap ETF,21711110,28778755,1246,1354
+XBI,4.5M,10.1M,Health,2-6-06,1x,State Street SPDR S&P Biotech ETF,4461920,10101750,1242,1070
+XLV,5.9M,10.9M,Health,12-22-98,1x,State Street Health Care Select Sector SPDR ETF,5850485,10917830,1274,1575
+HYG,17.4M,33.4M,High Yield Bond,4-11-07,1x,iShares iBoxx $ High Yield Corporate Bond ETF,17412730,33352535,1296,1057
+JNK,4.5M,3.0M,High Yield Bond,12-4-07,1x,State Street SPDR Bloomberg High Yield Bond ETF,4463295,3035395,1298,1024
+INDA,3.6M,6.6M,India Equity,2-3-12,1x,iShares MSCI India ETF,3567815,6559140,1196,680
+XLI,9.3M,8.3M,Industrials,12-22-98,1x,State Street Industrial Select Sector SPDR ETF,9260755,8315475,1271,1574
+AGG,5.1M,9.0M,Intermediate Core Bond,9-29-03,1x,iShares Core U.S. Aggregate Bond ETF,5081245,8972640,1228,1269
+BND,3.3M,8.3M,Intermediate Core Bond,4-10-07,1x,Vanguard Total Bond Market Index Fund,3301030,8309178,1213,1050
+GOVT,3.8M,7.6M,Intermediate Government,2-24-12,1x,iShares U.S. Treasury Bond ETF,3759775,7589830,1196,572
+EWJ,6.4M,6.6M,Japan Stock,3-18-96,1x,iShares MSCI Japan ETF,6420535,6588580,1300,2053
+IVV,3.9M,13.4M,Large Blend,5-19-00,1x,iShares Core S&P 500 ETF,3934785,13369320,1261,1584
+SCHB,3.3M,10.6M,Large Blend,11-3-09,1x,Schwab U.S. Broad Market ETF,3286890,10570870,1182,887
+SCHX,4.8M,14.0M,Large Blend,11-3-09,1x,Schwab U.S. Large-Cap ETF,4778730,14025460,1184,905
+SPY,60.5M,64.6M,Large Blend,1-29-93,1x,State Street SPDR S&P 500 ETF Trust,60470400,64642470,1274,2114
+IWF,6.3M,6.5M,Large Growth,5-26-00,1x,iShares Russell 1000 Growth ETF,6250680,6505820,1269,1571
+QQQ,20.1M,41.9M,Large Growth,3-10-99,1x,Invesco QQQ Trust,20097205,41915645,1265,1646
+VUG,3.6M,8.6M,Large Growth,1-30-04,1x,Vanguard Growth Index Fund ETF Shares,3585810,8579510,1247,1325
+TLT,7.7M,25.9M,Long Government,7-30-02,1x,iShares 20+ Year Treasury Bond ETF,7650745,25872215,1258,1479
+IJH,4.5M,8.6M,Mid-Cap Blend,5-26-00,1x,iShares Core S&P Mid-Cap ETF,4454250,8567360,1270,1678
+XLB,9.3M,11.8M,Natural Resources,12-22-98,1x,State Street Materials Select Sector SPDR ETF,9302840,11837470,1275,1602
+PFF,3.9M,3.7M,Preferred Stock,3-30-07,1x,iShares Preferred and Income Securities ETF,3892045,3736800,1320,1070
+IYR,7.2M,6.4M,Real Estate,6-19-00,1x,iShares U.S. Real Estate ETF,7182655,6363080,1257,1578
+VNQ,5.3M,3.6M,Real Estate,9-29-04,1x,Vanguard Real Estate Index Fund ETF Shares,5297925,3606630,1234,1229
+IJR,3.2M,4.8M,Small Blend,5-26-00,1x,iShares Core S&P Small-Cap ETF,3172180,4773250,1257,1554
+IWM,15.3M,30.0M,Small Blend,5-26-00,1x,iShares Russell 2000 ETF,15303150,29998735,1262,1553
+SMH,6.4M,13.2M,Technology,6-5-00,1x,VanEck Semiconductor ETF,6368360,13212450,1280,1463
+VGT,3.6M,5.4M,Technology,1-30-04,1x,Vanguard Information Technology Index Fund ETF Shares,3620880,5416220,1243,1294
+XLK,15.8M,15.0M,Technology,12-22-98,1x,State Street Technology Select Sector SPDR ETF,15763560,14957800,1269,1653
+XLU,28.5M,21.1M,Utilities,12-22-98,1x,State Street Utilities Select Sector SPDR ETF,28514980,21100630,1262,1510
