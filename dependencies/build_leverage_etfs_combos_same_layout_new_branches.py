@@ -178,7 +178,13 @@ def build_portfolio(portfolio_name: str, selected_trades: pd.DataFrame, curve_se
             trade_id = f"{component}__{idx}"
             if trade_id not in selected_ids:
                 continue
-            mask = (trade_id_df.index >= row["entry_date"]) & (trade_id_df.index <= row["exit_date"])
+            # Causal fix: strict ">" so a trade bought at day D's close joins the
+            # 1/N divisor only from D+1. With ">=", the new trade ($0 P&L on D)
+            # retroactively diluted its own entry day's losses; entries cluster on
+            # big down days, so the equity curve booked only N/(N+entries) of each
+            # crash day. Same trades: >= gives ~40% CAGR / 35% max DD; > gives
+            # ~16% CAGR / 85% max DD, matching a broker-style daily replay.
+            mask = (trade_id_df.index > row["entry_date"]) & (trade_id_df.index <= row["exit_date"])
             trade_id_df.loc[mask, component] = trade_id
             meta = row.to_dict()
             meta["trade_id"] = trade_id

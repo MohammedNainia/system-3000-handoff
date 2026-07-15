@@ -166,7 +166,10 @@ def build_portfolio(
             trade_id = f"{row['system_name']}__{component}__{idx}"
             if trade_id not in selected_ids:
                 continue
-            mask = (trade_id_df.index >= row["entry_date"]) & (trade_id_df.index <= row["exit_date"])
+            # Causal fix (same as build_leverage_etfs_combos_same_layout_new_branches):
+            # strict ">" so a trade entered at day D's close joins the 1/N divisor
+            # only from D+1 instead of diluting its own entry day's losses.
+            mask = (trade_id_df.index > row["entry_date"]) & (trade_id_df.index <= row["exit_date"])
             trade_id_df.loc[mask, component] = trade_id
             meta = row.to_dict()
             meta["trade_id"] = trade_id
