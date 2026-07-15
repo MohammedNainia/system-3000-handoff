@@ -1,0 +1,158 @@
+SYSTEM 3000 CORRECTED BACKTEST LOGIC NOTES
+==========================================
+
+Why this file exists
+--------------------
+This repo was cleaned up after Hassan reviewed the original backtest logic.
+The original results were too optimistic because the old code counted P&L on
+the entry day even though the trade is entered at the close.
+
+
+The old mistake
+---------------
+Old logic:
+
+- A branch fires on day D.
+- The system enters at day D close.
+- But the backtest counted day D as an active trading day.
+- That means the trade was getting P&L for a day it did not actually hold.
+
+Simple example:
+
+- Signal fires Monday near the close.
+- We buy at Monday close.
+- The old backtest still counted Monday's close-to-close move.
+- That is wrong because we were not in the trade during Monday's session.
+
+
+Corrected logic
+---------------
+Correct logic:
+
+- A branch fires on day D.
+- Entry happens at day D close.
+- The trade gets no P&L on day D.
+- The first P&L day is the next trading day, D+1.
+- The exit day is counted.
+
+In code terms:
+
+Old active mask:
+
+    index >= entry_date and index <= exit_date
+
+Correct active mask:
+
+    index > entry_date and index <= exit_date
+
+
+Portfolio capital logic
+-----------------------
+The corrected portfolio uses one fixed $100,000 notional pool.
+
+- It does not compound position size as equity grows.
+- It does not shrink position size as equity drops.
+- If one trade is open, that trade receives 100% of the $100k pool.
+- If two trades are open, each receives 50%.
+- If five trades are open, each receives 20%.
+- The split is recalculated every trading day based on currently open trades.
+
+
+Drawdown logic
+--------------
+Drawdown is calculated from daily close equity:
+
+    equity / cumulative_max_equity - 1
+
+No intraday high/low drawdown is used.
+
+
+Mark-to-market logic
+--------------------
+Open positions are marked to market every day using adjusted close.
+
+- Unrealized P&L is included in daily equity.
+- Closed-trade P&L and open-trade P&L both affect the equity curve.
+
+
+Same-day exit and re-entry
+--------------------------
+This repo disables same-day exit/re-entry by default.
+
+Meaning:
+
+- If a branch exits on day D, it cannot immediately open another trade on the
+  same day D.
+- It can only enter again on a later trading day.
+
+This is controlled in:
+
+    config/system_config.json
+
+    "allow_same_day_reentry": false
+
+
+Branch selection logic
+----------------------
+Branches are selected using corrected IS metrics only.
+
+Ticker universe filter:
+
+- Ticker must start before the configured start-date cutoff.
+- Ticker must pass the configured IS last-20-trading-day average volume filter.
+- Current default volume filter is 0, meaning no volume filter.
+- The ticker screening output is saved separately so it can be audited.
+
+Main branch filter:
+
+- IS CAGR Projection >= 60%
+- Minimum IS trades >= 40
+- QS/RSI exit
+- No moving average
+
+System 3000 non-leveraged ETF filter:
+
+- Non-leveraged ETF branches must also have IS TIMAR1 >= 2.
+
+2x overlay rule for non-leveraged ETF branches:
+
+- If a non-leveraged branch has IS CAGR Projection >= 60%
+- And IS Max DD <= 12%
+- Then that branch is treated as 2x leveraged in the portfolio.
+
+
+Daily trade selection
+---------------------
+For each entry day:
+
+- If multiple branches fire, only one new branch is selected.
+- The selected branch is the one with the highest corrected IS CAGR Projection.
+- Other same-day signals are counted as overlapping signals but are not selected.
+
+
+Important distinction
+---------------------
+There are two different ideas:
+
+1. Correcting only the portfolio accounting.
+2. Rebuilding the branch list using corrected branch-level scoring.
+
+When branch scoring is corrected, the passing branch list can change.
+That means the number of trades can change too.
+
+This is expected because:
+
+    CAGR Projection = CAGR / Time In Market
+
+Once entry-day exposure is removed, Time In Market can change, which can change
+CAGR Projection and therefore which branches pass the filter.
+
+
+What is corrected in this repo
+------------------------------
+This repo corrects both:
+
+- Branch-level scoring.
+- Portfolio-level accounting.
+
+The goal is to avoid carrying forward the old lookahead-style entry-day P&L bug.

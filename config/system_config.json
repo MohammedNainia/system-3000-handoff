@@ -1,0 +1,49 @@
+{
+  "data_dir": "data",
+  "output_dir": "outputs",
+  "capital": 100000,
+  "is_end": "2019-12-31",
+  "oos_start": "2020-01-01",
+  "started_before": "2015-01-01",
+  "min_is_last20_avg_volume": 0,
+  "period_min": 5,
+  "period_max": 21,
+  "threshold_min": 1,
+  "threshold_max": 101,
+  "min_is_trades": 40,
+  "min_is_cagr_projection": 60.0,
+  "nonlev_min_is_timar1": 2.0,
+  "nonlev_2x_min_is_cagr_projection": 60.0,
+  "nonlev_2x_max_is_dd": 12.0,
+  "allow_same_day_reentry": false,
+  "selection": "highest_corrected_is_cagr_projection",
+  "exit": "QS/RSI",
+  "moving_average": "None",
+  "accounting": {
+    "entry": "entry at signal day close",
+    "first_pnl_day": "next trading day after entry",
+    "exit_day_counted": true,
+    "portfolio_capital": "fixed 100000 notional pool",
+    "daily_split": "split equally across open trades each day",
+    "compounding_position_size": false,
+    "drawdown": "daily close equity / cumulative max - 1"
+  },
+  "groups": {
+    "leveraged": [
+      "TQQQ", "UPRO", "UDOW", "TECL", "SSO", "SOXL", "QLD", "TMF", "TNA", "UCO", "AGQ"
+    ],
+    "nonlev_old": [
+      "BKLN", "GLD", "IAU", "SLV", "XLY", "XLP", "LQD", "EEM", "IEMG", "VWO",
+      "AMLP", "XLE", "XOP", "GDX", "GDXJ", "EZU", "KRE", "EWA", "EWG", "EWY",
+      "EWZ", "EFA", "IEFA", "SCHF", "VEA", "ASHR", "EWH", "EWT", "FXI", "XBI",
+      "XLV", "HYG", "JNK", "INDA", "XLI", "AGG", "BND", "GOVT", "EWJ", "IVV",
+      "SCHB", "SCHX", "SPY", "IWF", "QQQ", "VUG", "TLT", "IJH", "XLB", "PFF",
+      "IYR", "VNQ", "IJR", "IWM", "SMH", "VGT", "XLK", "XLU"
+    ],
+    "nonlev_new": [
+      "SCHD", "KWEB", "IGV", "SPLG", "SOXX", "RSP", "PSLV", "SCHG", "ARKK",
+      "SPIB", "SCHH", "UVXY", "IEF", "VXUS", "QYLD", "VOO", "PDBC", "EMB",
+      "USO", "UNG", "ICLN", "DIA", "SPTL", "XRT", "SILJ", "VCLT", "USFR"
+    ]
+  }
+}
