@@ -1,7 +1,10 @@
 __pycache__/
 *.pyc
-*.log
 .venv/
-venv/
-data/
-results/
+outputs/*.csv
+outputs/*.png
+outputs/*.log
+data/*.csv
+data/download_failures.csv
+!data/.gitkeep
+!outputs/.gitkeep
